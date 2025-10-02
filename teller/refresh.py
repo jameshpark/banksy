@@ -66,8 +66,8 @@ def inject_enrollment_id(enrollment_id):
         raise
 
 
-def verify_access_token(access_token):
-    # Run a curl command to verify the access token's validity
+def verify_access_token(access_token, account_ids=None):
+    # First verify the token can access accounts
     curl_command = [
         "curl",
         "--cert", "../src/main/resources/secrets/certificate.pem",
@@ -77,13 +77,29 @@ def verify_access_token(access_token):
     ]
     try:
         result = subprocess.run(curl_command, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
-        if result.returncode == 0 and "error" not in result.stdout.lower():
-            print("Access token is valid.")
-            return True
-        else:
+        if result.returncode != 0 or "error" in result.stdout.lower():
             print("Access token is invalid or expired.")
             print(f"Curl output: {result.stdout}")
             return False
+        
+        # If account IDs provided, also verify transaction access for each account
+        if account_ids:
+            for account_id in account_ids:
+                transaction_curl = [
+                    "curl",
+                    "--cert", "../src/main/resources/secrets/certificate.pem",
+                    "--key", "../src/main/resources/secrets/private_key.pem",
+                    "-u", f"{access_token}:",
+                    f"https://api.teller.io/accounts/{account_id}/transactions?count=1"
+                ]
+                tx_result = subprocess.run(transaction_curl, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
+                if tx_result.returncode != 0 or "error" in tx_result.stdout.lower():
+                    print(f"Access token cannot access transactions for account {account_id}")
+                    print(f"Response: {tx_result.stdout}")
+                    return False
+        
+        print("Access token is valid and can access all required endpoints.")
+        return True
     except Exception as e:
         print(f"Error verifying access token: {e}")
         return False
@@ -258,8 +274,12 @@ def main():
             print(f"Failed to load enrollment data from {enrollment_file}: {e}. Moving on to next file.")
             continue
 
-        # Step 1: Verify the access token
-        if verify_access_token(access_token):
+        # Step 1: Verify the access token (including transaction access if accounts are present)
+        account_ids = None
+        if enrollment_data.get("accounts"):
+            account_ids = [acc.get("id") for acc in enrollment_data["accounts"] if acc.get("id")]
+        
+        if verify_access_token(access_token, account_ids):
             print(f"Access token in {enrollment_file} is valid. No further action required.")
             continue
 
