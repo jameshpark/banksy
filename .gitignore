@@ -47,3 +47,5 @@ local.merchants.json
 teller/enrollment*.json
 tokens/
 **/**.pem
+.amex_secrets
+Pipfile.lock
