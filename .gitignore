@@ -45,6 +45,7 @@ transactions-extracted/**
 local.properties
 local.merchants.json
 teller/enrollment*.json
+plaid-feeds.json
 tokens/
 **/**.pem
 .amex_secrets

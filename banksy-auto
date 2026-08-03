@@ -29,6 +29,23 @@ echo -e "${GREEN}    🚀 Banksy Full Automation      ${NC}"
 echo -e "${GREEN}=====================================${NC}"
 echo ""
 
+if [[ "$*" == *"--extract-from=PLAID"* ]]; then
+    if ! command -v plaid &> /dev/null; then
+        echo -e "${RED}❌ Plaid CLI is not installed${NC}"
+        echo "Install it with: brew install plaid/plaid-cli/plaid"
+        exit 1
+    fi
+    if ! command -v mvn &> /dev/null; then
+        echo -e "${RED}❌ Maven is not installed${NC}"
+        exit 1
+    fi
+
+    cd "$SCRIPT_DIR"
+    mvn clean package -DskipTests || exit $?
+    ./banksy "$@"
+    exit $?
+fi
+
 # Check if Python 3 is installed
 if ! command -v python3 &> /dev/null; then
     echo -e "${RED}❌ Python 3 is not installed${NC}"

@@ -87,6 +87,45 @@ While you _can_ install the standalone compiler, I'd recommend installing Intell
    ```
    1. You can also just click the green arrow next to `fun main()` in IntelliJ IDEA
 
+### Plaid Setup
+
+Banksy uses Plaid's official CLI for Dashboard authentication, Hosted Link, and secure token storage. No Plaid secret or access token belongs in this repository.
+
+```shell
+brew install plaid/plaid-cli/plaid
+plaid login
+plaid config set --env production
+
+plaid link --products transactions
+plaid item rename <chase-item-id> chase
+
+plaid link --products transactions
+plaid item rename <amex-item-id> american-express
+```
+
+Create a local, gitignored `plaid-feeds.json` containing the item alias and Plaid account ID for each Banksy feed:
+
+```json
+[
+  {
+    "feedName": "CHASE_CHECKING",
+    "item": "chase",
+    "accountId": "<plaid-account-id>"
+  },
+  {
+    "feedName": "AMEX_GOLD",
+    "item": "american-express",
+    "accountId": "<plaid-account-id>"
+  }
+]
+```
+
+Use `plaid item get --item chase --json` and `plaid item get --item american-express --json` to find the account IDs. Then run:
+
+```shell
+./banksy-auto etl --extract-from=PLAID --export-to=GOOGLE_SHEET
+```
+
 **NOTE**: once the project is built, you can run Banksy simply by calling
 ```shell
 ./banksy [--export-to-google-sheets=true/false, --help]
