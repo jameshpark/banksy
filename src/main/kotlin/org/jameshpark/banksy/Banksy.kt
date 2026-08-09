@@ -12,7 +12,6 @@ import java.io.FileNotFoundException
 import java.time.LocalDate
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.supervisorScope
-import org.jameshpark.banksy.clients.TellerClient
 import org.jameshpark.banksy.clients.PlaidCliClient
 import org.jameshpark.banksy.database.Dao
 import org.jameshpark.banksy.database.DefaultDatabase
@@ -20,26 +19,22 @@ import org.jameshpark.banksy.database.NoOpDatabase
 import org.jameshpark.banksy.exporter.CsvExporter
 import org.jameshpark.banksy.exporter.GoogleSheetsExporter
 import org.jameshpark.banksy.extractor.CsvExtractor
-import org.jameshpark.banksy.extractor.TellerExtractor
 import org.jameshpark.banksy.extractor.PlaidExtractor
 import org.jameshpark.banksy.loader.DefaultLoader
 import org.jameshpark.banksy.models.CsvFeed
 import org.jameshpark.banksy.models.CsvSink
 import org.jameshpark.banksy.models.GoogleSheetsSink
 import org.jameshpark.banksy.models.PlaidFeed
-import org.jameshpark.banksy.models.TellerFeed
 import org.jameshpark.banksy.transformer.DefaultTransformer
 import org.jameshpark.banksy.utils.csvFeedsFromProperties
 import org.jameshpark.banksy.utils.launchApp
 import org.jameshpark.banksy.utils.plaidFeedsFromJson
 import org.jameshpark.banksy.utils.require
 import org.jameshpark.banksy.utils.sheetsServiceFromProperties
-import org.jameshpark.banksy.utils.tellerFeedsFromJson
 
 enum class ExtractionSource {
     CSV,
     PLAID,
-    TELLER,
 }
 
 enum class ExportDestination {
@@ -74,22 +69,6 @@ class EtlCommand : CliktCommand() {
                                     logger.warn { "No transaction csv files found. Quitting..." }
                                     return@launchApp
                                 }
-                            }
-                        extractor to feeds
-                    }
-
-                    ExtractionSource.TELLER -> {
-                        val tellerClient = TellerClient.fromProperties(properties).register()
-                        val extractor = TellerExtractor(dao, tellerClient)
-                        val feeds =
-                            try {
-                                tellerFeedsFromJson(properties.require("teller.feeds.json.path"))
-                            } catch (e: FileNotFoundException) {
-                                logger.warn { "No teller feeds found. Quitting..." }
-                                return@launchApp
-                            } catch (e: JsonMappingException) {
-                                logger.error(e) { "Failed to load Teller feeds from json. Quitting..." }
-                                return@launchApp
                             }
                         extractor to feeds
                     }
@@ -130,12 +109,6 @@ class EtlCommand : CliktCommand() {
                                 is CsvExtractor -> {
                                     (feed as CsvFeed).let {
                                         extractor.extract(it, fromDate) to it.file.name
-                                    }
-                                }
-
-                                is TellerExtractor -> {
-                                    (feed as TellerFeed).let {
-                                        extractor.extract(it, fromDate) to it.feedName.name
                                     }
                                 }
 

@@ -1,0 +1,626 @@
+[
+  {
+    "date": [
+      2025,
+      6,
+      18
+    ],
+    "description": "ONE GAS TEXAS PR UTIL PAYMT PPD ID: 9731520922",
+    "amount": 46.7,
+    "category": "UTILITIES",
+    "type": "DEBIT",
+    "originHash": "a8bddb26f6016bde6e6806239a0542a7"
+  },
+  {
+    "date": [
+      2025,
+      6,
+      17
+    ],
+    "description": "UBER EATS help.uber.com CA",
+    "amount": 60.66,
+    "category": "RESTAURANTS",
+    "type": "DEBIT",
+    "originHash": "301330a487a24da378588c2dcdc837d2"
+  },
+  {
+    "date": [
+      2025,
+      6,
+      17
+    ],
+    "description": "UNIVERSITY FCU PREAUTHDFT PPD ID: 9314977405",
+    "amount": 545.67,
+    "category": "CAR_PAYMENT",
+    "type": "DEBIT",
+    "originHash": "e975d83fa044baffd4febd203c204395"
+  },
+  {
+    "date": [
+      2025,
+      6,
+      17
+    ],
+    "description": "COSTCO BY INSTACART INSTACART.COM",
+    "amount": 83.28,
+    "category": "GROCERIES",
+    "type": "DEBIT",
+    "originHash": "e4e700e31fa93091501ae3b7d5f59224"
+  },
+  {
+    "date": [
+      2025,
+      6,
+      17
+    ],
+    "description": "YMCA/SGULL/SFARER/KANATA 919-5829310",
+    "amount": 60.9,
+    "category": "ESSENTIALS",
+    "type": "DEBIT",
+    "originHash": "d9d0fb3169cfcb0e727ef0c21edbeb02"
+  },
+  {
+    "date": [
+      2025,
+      6,
+      15
+    ],
+    "description": "Zelle payment to Dad 25142891602",
+    "amount": 200.0,
+    "category": "GIFT_DONATION",
+    "type": "DEBIT",
+    "originHash": "9913d9732d4ccacbe9373b6ce89edd84"
+  },
+  {
+    "date": [
+      2025,
+      6,
+      14
+    ],
+    "description": "NYTimes.COM NY TIMES(800)698-4637 NY",
+    "amount": 4.26,
+    "category": "PRODUCTIVITY",
+    "type": "DEBIT",
+    "originHash": "3d545e513a54d4f70c3707ce525f1297"
+  },
+  {
+    "date": [
+      2025,
+      6,
+      14
+    ],
+    "description": "Platinum Digital Entertainment Credit",
+    "amount": 4.26,
+    "category": "STREAMING",
+    "type": "CREDIT",
+    "originHash": "93b814ae6916cfd954117dd335e414c8"
+  },
+  {
+    "date": [
+      2025,
+      6,
+      14
+    ],
+    "description": "TARGET 00019323 APEX",
+    "amount": 40.03,
+    "category": "GROCERIES",
+    "type": "DEBIT",
+    "originHash": "7a49069294d4c11cf272d1d068c3d881"
+  },
+  {
+    "date": [
+      2025,
+      6,
+      13
+    ],
+    "description": "Platinum Digital Entertainment Credit",
+    "amount": 15.14,
+    "category": "STREAMING",
+    "type": "CREDIT",
+    "originHash": "fbce5b95d40cb5d1163b410865b518e7"
+  },
+  {
+    "date": [
+      2025,
+      6,
+      13
+    ],
+    "description": "PEACOCK NEW YORK CITY NY",
+    "amount": 15.14,
+    "category": "STREAMING",
+    "type": "DEBIT",
+    "originHash": "229e78a212a453dc43e3c21e0248930b"
+  },
+  {
+    "date": [
+      2025,
+      6,
+      13
+    ],
+    "description": "THECARPARK 603 W MORGAN S RALEIGH",
+    "amount": 3.0,
+    "category": "UNCATEGORIZED",
+    "type": "DEBIT",
+    "originHash": "5649cc829b657a4b3e05415f5fc90818"
+  },
+  {
+    "date": [
+      2025,
+      6,
+      13
+    ],
+    "description": "RBC CAPITAL MARK PAYROLL PPD ID: 141141633A",
+    "amount": 3834.03,
+    "category": "INCOME",
+    "type": "CREDIT",
+    "originHash": "eeab313619dd632422a0834755846f2f"
+  },
+  {
+    "date": [
+      2025,
+      6,
+      13
+    ],
+    "description": "SP TUFT PAW TUFTANDPAW.CO",
+    "amount": 107.23,
+    "category": "PET",
+    "type": "DEBIT",
+    "originHash": "f929e123a87d7f42d74ce86051d99a5c"
+  },
+  {
+    "date": [
+      2025,
+      6,
+      13
+    ],
+    "description": "URBANTAILS.VET URBANTAILS.VE",
+    "amount": 64.56,
+    "category": "PET",
+    "type": "DEBIT",
+    "originHash": "6e88c538d3c67bbe8e2412fef01e509d"
+  },
+  {
+    "date": [
+      2025,
+      6,
+      13
+    ],
+    "description": "GOOGLE *FIBER 22P5FX g.co/helppay#",
+    "amount": 72.16,
+    "category": "UTILITIES",
+    "type": "DEBIT",
+    "originHash": "8dbb14c7d8c5bfaba89f7add4b646f8c"
+  },
+  {
+    "date": [
+      2025,
+      6,
+      12
+    ],
+    "description": "COOK OUT SHANNON RD DURHAM NC",
+    "amount": 18.25,
+    "category": "RESTAURANTS",
+    "type": "DEBIT",
+    "originHash": "bf66029d62ce37fda9805df9d44d4bec"
+  },
+  {
+    "date": [
+      2025,
+      6,
+      12
+    ],
+    "description": "UBER EATS help.uber.com CA",
+    "amount": 18.16,
+    "category": "RESTAURANTS",
+    "type": "DEBIT",
+    "originHash": "15cb668466eaffee5747508b02753ee8"
+  },
+  {
+    "date": [
+      2025,
+      6,
+      12
+    ],
+    "description": "SHELL 12354813003 888-467-4355",
+    "amount": 55.68,
+    "category": "GAS",
+    "type": "DEBIT",
+    "originHash": "5cacf333f86fe74e0322be945f714158"
+  },
+  {
+    "date": [
+      2025,
+      6,
+      11
+    ],
+    "description": "AplPay COCOA CINNAMODurham NC",
+    "amount": 9.35,
+    "category": "COFFEE",
+    "type": "DEBIT",
+    "originHash": "cddcc42b966ad31f783ce2a06cfffce9"
+  },
+  {
+    "date": [
+      2025,
+      6,
+      11
+    ],
+    "description": "CRUX PSYCHOTHERAPY LLC 412-212-7117",
+    "amount": 250.0,
+    "category": "MEDICAL",
+    "type": "DEBIT",
+    "originHash": "31afe8f0ceea3f8fc4788ee94e9eb4e3"
+  },
+  {
+    "date": [
+      2025,
+      6,
+      11
+    ],
+    "description": "PAYPAL *CJOLIVEYOUN OLI 4029357733",
+    "amount": 308.29,
+    "category": "UNCATEGORIZED",
+    "type": "DEBIT",
+    "originHash": "a8a40288d7aeb8fd995344528fc7525a"
+  },
+  {
+    "date": [
+      2025,
+      6,
+      10
+    ],
+    "description": "AUTOPAY PAYMENT - THANK YOU",
+    "amount": 317.06,
+    "category": "TRANSFER",
+    "type": "CREDIT",
+    "originHash": "2a470e75781715f1dfc8dda49d444a07"
+  },
+  {
+    "date": [
+      2025,
+      6,
+      10
+    ],
+    "description": "AplPay DOMINO'S 5508DURHAM NC",
+    "amount": 36.69,
+    "category": "RESTAURANTS",
+    "type": "DEBIT",
+    "originHash": "acc8bce34644451b8d55d9b35b1c8663"
+  },
+  {
+    "date": [
+      2025,
+      6,
+      10
+    ],
+    "description": "AMERICAN EXPRESS ACH PMT A8086 WEB ID: 9493560001",
+    "amount": 317.06,
+    "category": "TRANSFER",
+    "type": "DEBIT",
+    "originHash": "45d11be171e9de202a18557e1d4796fe"
+  },
+  {
+    "date": [
+      2025,
+      6,
+      9
+    ],
+    "description": "AplPay COCOA CINNAMODurham NC",
+    "amount": 6.28,
+    "category": "COFFEE",
+    "type": "DEBIT",
+    "originHash": "a9e0c851cfb4ce1f36558f7f9837d18d"
+  },
+  {
+    "date": [
+      2025,
+      6,
+      9
+    ],
+    "description": "AplPay TST* LITURGY DURHAM NC",
+    "amount": 46.75,
+    "category": "COFFEE",
+    "type": "DEBIT",
+    "originHash": "ea1d7a6c89d97ac5484f94f6394c2c8d"
+  },
+  {
+    "date": [
+      2025,
+      6,
+      9
+    ],
+    "description": "CTLP*M M Fowler Inc DURHAM",
+    "amount": 5.1,
+    "category": "CAR_UPKEEP",
+    "type": "DEBIT",
+    "originHash": "d7d285bae256bf8e9617cd9ec1c3eb02"
+  },
+  {
+    "date": [
+      2025,
+      6,
+      9
+    ],
+    "description": "CTLP*M M Fowler Inc DURHAM",
+    "amount": 5.1,
+    "category": "CAR_UPKEEP",
+    "type": "DEBIT",
+    "originHash": "c0946ece4c683dc6639fbbf41e3ab475"
+  },
+  {
+    "date": [
+      2025,
+      6,
+      8
+    ],
+    "description": "UBER *TRIP HELP.UBER.COM",
+    "amount": 12.93,
+    "category": "TRANSPORTATION",
+    "type": "DEBIT",
+    "originHash": "556d57355404e4d765b5c77170c723f6"
+  },
+  {
+    "date": [
+      2025,
+      6,
+      6
+    ],
+    "description": "Zelle payment to Jeffrey Capital Oak Lawn Care 25036872513",
+    "amount": 50.0,
+    "category": "HOME_UPKEEP",
+    "type": "DEBIT",
+    "originHash": "608d63be81d791e036854f48d6d907cd"
+  },
+  {
+    "date": [
+      2025,
+      6,
+      6
+    ],
+    "description": "VENMO CASHOUT PPD ID: 5264681992",
+    "amount": 367.87,
+    "category": "UNCATEGORIZED",
+    "type": "CREDIT",
+    "originHash": "0b5d3fcebbeb74855861445679307baa"
+  },
+  {
+    "date": [
+      2025,
+      6,
+      6
+    ],
+    "description": "AMAZON MKTPL*NH09A4M92 Amzn.com/bill",
+    "amount": 32.9,
+    "category": "UNCATEGORIZED",
+    "type": "DEBIT",
+    "originHash": "7d162e60b63f34d6bb3ca27c7b466ecf"
+  },
+  {
+    "date": [
+      2025,
+      6,
+      6
+    ],
+    "description": "Amazon.com*N69S95KJ0 Amzn.com/bill",
+    "amount": 31.24,
+    "category": "UNCATEGORIZED",
+    "type": "DEBIT",
+    "originHash": "d0bbff309a33cd7681a5cc6b4655b789"
+  },
+  {
+    "date": [
+      2025,
+      6,
+      6
+    ],
+    "description": "AMAZON MKTPL*N614C0KK0 Amzn.com/bill",
+    "amount": 89.87,
+    "category": "UNCATEGORIZED",
+    "type": "DEBIT",
+    "originHash": "664a477f98897ca390fb587c9f9df821"
+  },
+  {
+    "date": [
+      2025,
+      6,
+      6
+    ],
+    "description": "Amazon.com*N60HO1KZ0 Amzn.com/bill",
+    "amount": 26.54,
+    "category": "UNCATEGORIZED",
+    "type": "DEBIT",
+    "originHash": "b720e1614d46387102bfa9b80515d989"
+  },
+  {
+    "date": [
+      2025,
+      6,
+      5
+    ],
+    "description": "Zelle payment from JULIE PARK PNCAA0SQu03j",
+    "amount": 92.5,
+    "category": "PHONE",
+    "type": "CREDIT",
+    "originHash": "20e0ac62acbe80094283f676a52d7462"
+  },
+  {
+    "date": [
+      2025,
+      6,
+      5
+    ],
+    "description": "Zelle payment from JULIE PARK PNCAA0SQu03r",
+    "amount": 92.5,
+    "category": "PHONE",
+    "type": "CREDIT",
+    "originHash": "dad7405f99de3c2135a622a0b0f43d2d"
+  },
+  {
+    "date": [
+      2025,
+      6,
+      4
+    ],
+    "description": "AplPay COCOA CINNAMODurham NC",
+    "amount": 6.38,
+    "category": "COFFEE",
+    "type": "DEBIT",
+    "originHash": "5b0322d8c8b01f33a61d47ca2fc8ec40"
+  },
+  {
+    "date": [
+      2025,
+      6,
+      4
+    ],
+    "description": "VENMO CASHOUT PPD ID: 5264681992",
+    "amount": 1800.0,
+    "category": "UNCATEGORIZED",
+    "type": "CREDIT",
+    "originHash": "92c1a6a4da9b4d46aa66f8e06ec58bd2"
+  },
+  {
+    "date": [
+      2025,
+      6,
+      4
+    ],
+    "description": "VENMO CASHOUT PPD ID: 5264681992",
+    "amount": 1800.0,
+    "category": "UNCATEGORIZED",
+    "type": "CREDIT",
+    "originHash": "add59f1de990997e23dc063c0e481f86"
+  },
+  {
+    "date": [
+      2025,
+      6,
+      4
+    ],
+    "description": "VENMO CASHOUT PPD ID: 5264681992",
+    "amount": 230.98,
+    "category": "UNCATEGORIZED",
+    "type": "CREDIT",
+    "originHash": "9502fe49b6723927476855b643c58e62"
+  },
+  {
+    "date": [
+      2025,
+      6,
+      4
+    ],
+    "description": "ARTEMER LTD RAMAT GAN",
+    "amount": 50.0,
+    "category": "GIFT_DONATION",
+    "type": "DEBIT",
+    "originHash": "7c7544db14ae6a803a9549b999711b4c"
+  },
+  {
+    "date": [
+      2025,
+      6,
+      4
+    ],
+    "description": "CRUX PSYCHOTHERAPY LLC 412-212-7117",
+    "amount": 250.0,
+    "category": "MEDICAL",
+    "type": "DEBIT",
+    "originHash": "a95b9c7244e23ef172379e0a3c0b3ce6"
+  },
+  {
+    "date": [
+      2025,
+      6,
+      3
+    ],
+    "description": "AplPay COCOA CINNAMODurham NC",
+    "amount": 15.03,
+    "category": "COFFEE",
+    "type": "DEBIT",
+    "originHash": "2c3ff2414d1777d4c94efe81055e9821"
+  },
+  {
+    "date": [
+      2025,
+      6,
+      3
+    ],
+    "description": "5/3 MORTGAGE LN PAYMENT PPD ID: 1310281170",
+    "amount": 2820.29,
+    "category": "MORTGAGE",
+    "type": "DEBIT",
+    "originHash": "534d8b94ac9765092c435514ca75b18c"
+  },
+  {
+    "date": [
+      2025,
+      6,
+      3
+    ],
+    "description": "Zelle payment to EMMANUEL JPM99bau1jp1",
+    "amount": 60.0,
+    "category": "ESSENTIALS",
+    "type": "DEBIT",
+    "originHash": "fe8248efb128e2d673553f7a1aa1cef8"
+  },
+  {
+    "date": [
+      2025,
+      6,
+      3
+    ],
+    "description": "CHASE CREDIT CRD AUTOPAY PPD ID: 4760039224",
+    "amount": 2416.39,
+    "category": "TRANSFER",
+    "type": "DEBIT",
+    "originHash": "edc0cf04fe8217dea3719d455008ace5"
+  },
+  {
+    "date": [
+      2025,
+      6,
+      3
+    ],
+    "description": "ATT Payment PPD ID: 9864031004",
+    "amount": 226.63,
+    "category": "PHONE",
+    "type": "DEBIT",
+    "originHash": "952d0dc81948dc5ab5b1c22455481564"
+  },
+  {
+    "date": [
+      2025,
+      6,
+      3
+    ],
+    "description": "COSTCO BY INSTACART INSTACART.COM",
+    "amount": 135.47,
+    "category": "GROCERIES",
+    "type": "DEBIT",
+    "originHash": "fa84c0c8aad1e6f4f12a7efad4933d15"
+  },
+  {
+    "date": [
+      2025,
+      6,
+      3
+    ],
+    "description": "AMAZON MKTPL*N615E9V71 Amzn.com/bill",
+    "amount": 69.86,
+    "category": "UNCATEGORIZED",
+    "type": "DEBIT",
+    "originHash": "e15f04293eca2379d57c2be3363e6093"
+  },
+  {
+    "date": [
+      2025,
+      6,
+      2
+    ],
+    "description": "AUTOMATIC PAYMENT - THANK YOU",
+    "amount": 2416.39,
+    "category": "TRANSFER",
+    "type": "CREDIT",
+    "originHash": "2816a39282189b64ee5136bd147cb877"
+  }
+]
