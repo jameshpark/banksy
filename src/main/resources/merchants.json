@@ -51,7 +51,7 @@
   },
   {
     "name": "Audible",
-    "category": "HOBBIES",
+    "category": "STREAMING",
     "regex": "audible(?=,\\sinc|\\.com)"
   },
   {

@@ -32,5 +32,6 @@ enum class Category(val critical: Boolean = false) {
     HOME_REPAIR(critical = true),
     VISION(critical = true),
     CAR_USE_EXPENSE,
-    STREAMING
+    STREAMING,
+    WEDDING
 }
